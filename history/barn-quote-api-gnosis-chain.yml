@@ -1,7 +1,7 @@
 url: https://barn.api.cow.fi/xdai/api/v1/quote
-status: down
-code: 404
-responseTime: 598
-lastUpdated: 2026-11-30T16:53:31.939Z
+status: up
+code: 200
+responseTime: 366
+lastUpdated: 2026-11-30T17:00:42.666Z
 startTime: 2026-05-29T13:12:13.062Z
 generator: Upptime <https://github.com/upptime/upptime>
