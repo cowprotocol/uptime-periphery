@@ -1,7 +1,7 @@
 url: https://barn.api.cow.fi/linea/api/v1/quote
-status: up
-code: 200
-responseTime: 378
-lastUpdated: 2026-12-02T09:47:19.314Z
+status: down
+code: 404
+responseTime: 616
+lastUpdated: 2026-12-02T12:25:33.985Z
 startTime: 2026-05-29T13:12:18.185Z
 generator: Upptime <https://github.com/upptime/upptime>
