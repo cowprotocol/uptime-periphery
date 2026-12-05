@@ -1,7 +1,7 @@
 url: https://1click.chaindefuser.com/v0/quote
-status: up
-code: 201
-responseTime: 1067
-lastUpdated: 2026-12-05T00:32:34.478Z
+status: down
+code: 500
+responseTime: 25183
+lastUpdated: 2026-12-05T00:51:22.627Z
 startTime: 2025-11-05T19:48:36.066Z
 generator: Upptime <https://github.com/upptime/upptime>
